@@ -1,0 +1,39 @@
+# Java AWT Calculator
+
+A simple calculator built using **Java AWT** (without JFrame). This calculator supports basic number inputs and a clear (`C`) button. It demonstrates GUI programming in Java using `Frame`, `Button`, `TextField`, and event handling.  
+
+## Features
+
+- Number buttons (0-9)  
+- Clear button (`C`) to reset the display  
+- Display field for showing input  
+- Window close button support to exit the application  
+- Absolute positioning using `setBounds`  
+
+## Screenshots
+
+_Add screenshots of your running application here (optional)._  
+
+![Calculator Screenshot](screenshot.png)
+
+## How to Run with Maven
+
+1. Make sure you have **Java JDK 21** installed.  
+2. Open a terminal in the project directory.  
+3. Compile the project:
+
+```bash
+mvn compile
+
+FOR RUNNING PROJECT
+mvn exec:java -Dexec.mainClass="com.mycompany.mavenproject7.Calc"
+
+
+
+Usage
+
+Click on the number buttons to enter numbers.
+
+Click C to clear the display.
+
+Close the window to exit the application.
